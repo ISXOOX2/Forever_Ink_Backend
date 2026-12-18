@@ -1,0 +1,2 @@
+ALTER TABLE disenos MODIFY COLUMN imagen LONGTEXT;
+ALTER TABLE diseno_imagenes MODIFY COLUMN imagen LONGTEXT;

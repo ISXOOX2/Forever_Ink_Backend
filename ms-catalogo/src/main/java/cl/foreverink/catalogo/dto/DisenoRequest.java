@@ -28,6 +28,7 @@ public record DisenoRequest(
         @Min(1) @Max(5) Integer nivelDolor,
         @Size(max = 60) String colorTinta,
         Boolean destacado,
-        @Size(max = 100) String imagen,
+        String imagen,
         List<String> imagenes) {
+
 }

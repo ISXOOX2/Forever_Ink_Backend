@@ -49,14 +49,15 @@ public class Diseno {
 
     private Boolean destacado;
 
-    @Column(length = 100)
+    @Column(columnDefinition = "LONGTEXT")
     private String imagen;
 
     @ElementCollection(fetch = FetchType.EAGER)
     @CollectionTable(name = "diseno_imagenes", joinColumns = @JoinColumn(name = "diseno_id"))
-    @Column(name = "imagen", length = 100)
+    @Column(name = "imagen", columnDefinition = "LONGTEXT")
     @OrderColumn(name = "orden")
     private List<String> imagenes;
+
 
     public Diseno() {
     }
